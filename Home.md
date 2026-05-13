@@ -17,7 +17,7 @@ The app is designed for Android devices with a minimal lo-fi inspired interface 
 
 Current Features
 
-Wish Management
+#Wish Management#
 
 - Create wishes
 - Edit wishes
@@ -26,21 +26,31 @@ Wish Management
 - Mark wishes as important
 - Mark wishes as fulfilled
 
-Search & Categories
+#Search & Categories#
 
 - Search saved wishes
 - Filter by category
 - View archived wishes
 
-Themes
+#Themes#
 
-Available themes:
+#Available themes:#
 
 - Dark
 - Midnight
 - Forest
 - Blossom
 - Light
+
+#Density layout#
+
+- Airy
+- Compact
+
+#Font style#
+ 
+- serif 
+- mono
 
 Data Management
 
@@ -50,7 +60,7 @@ Data Management
 
 ---
 
-Project Structure
+#Project Structure#
 
 Frontend
 
@@ -68,7 +78,7 @@ Android app generated using:
 
 Styling
 
-UI built using:
+#UI built using:#
 
 - CSS
 - Custom animations
@@ -76,7 +86,7 @@ UI built using:
 
 ---
 
-APK Distribution
+#APK Distribution#
 
 Kirijo APK releases are distributed through:
 
@@ -145,10 +155,10 @@ Planned Improvements
 
 ---
 
-Repository
+#Repository#
 
 Source code:
-https://github.com/Bytewave-coder/Kirijo
+[Click here for source code](https://github.com/Bytewave-coder/Kirijo)
 
 <img width="1080" height="2340" alt="Screenshot_2026-05-12-20-03-48-037_com byteswave kirijo" src="https://github.com/user-attachments/assets/a9e445c7-1899-4788-892a-d8e8ef13421b" />
 <img width="1080" height="2340" alt="Screenshot_2026-05-12-20-03-05-671_com byteswave kirijo" src="https://github.com/user-attachments/assets/59443258-8f64-499e-b12a-42b06857b684" />
